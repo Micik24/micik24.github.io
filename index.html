@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maciej Wajda: AI for science, physics simulators and RL</title>
+<meta name="description" content="Maciej Wajda, Munich. Crystal-Bench, a benchmark of physical intuition in frontier AI models. Odra, a quantum materials simulator for GPUs and CPUs. Materials research at TUM.">
+<meta name="author" content="Maciej Wajda">
+<meta name="theme-color" content="#f6f8f9">
+<link rel="canonical" href="https://mwajda.com/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Maciej Wajda">
+<meta property="og:title" content="Maciej Wajda">
+<meta property="og:description" content="AI for science, physics simulators and RL. Crystal-Bench, Odra, and materials research at TUM.">
+<meta property="og:url" content="https://mwajda.com/">
+<meta property="og:image" content="https://mwajda.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Maciej Wajda. AI for Science, Physics Simulators and RL. Contour lines of an electron density resolving from left to right.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@24Micik">
+<meta name="twitter:creator" content="@24Micik">
+<meta name="twitter:title" content="Maciej Wajda">
+<meta name="twitter:description" content="AI for science, physics simulators and RL. Crystal-Bench, Odra, and materials research at TUM.">
+<meta name="twitter:image" content="https://mwajda.com/assets/og.png">
+<link rel="preload" href="assets/fonts/stix-two-text.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/libre-franklin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <nav class="nav" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#notes">Notes</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="intro">
+      <h1>Maciej Wajda</h1>
+      <p class="place">Munich</p>
+      <p class="thesis">AI agents can already write code and run scientific software. In materials discovery, the bottleneck is moving to two places: faster physics simulators, and teaching AI genuine physical intuition. <span class="own">I work on both.</span></p>
+      <p class="bio">Mathematics undergrad and research assistant in materials science at TUM, in Prof. Frank Ortmann’s group.</p>
+      <p class="links">
+        <a href="mailto:maciej@mwajda.com">maciej@mwajda.com</a>
+        <a href="https://github.com/Micik24">GitHub</a>
+        <a href="https://www.linkedin.com/in/maciej-marcin-wajda/">LinkedIn</a>
+        <a href="https://x.com/24Micik">X</a>
+      </p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="sec" id="work">
+    <h2>Selected work</h2>
+
+    <article class="lead">
+      <div>
+        <h3>Crystal-Bench</h3>
+        <p class="key">On textbook crystals, frontier models score 79 to 93. Swap the elements or rearrange the atomic sites, and they drop to 24 to 52.</p>
+        <p>A benchmark testing whether frontier AI models understand materials physics, or just memorize textbook examples.</p>
+        <p class="links">
+          <a href="https://mwajda.com/crystal-bench/">Leaderboard &amp; traces</a>
+          <a href="https://github.com/Micik24/crystal-bench">Code</a>
+        </p>
+      </div>
+      <figure>
+        <div class="slope-head" aria-hidden="true"><span><b>Textbook</b></span><span><b>Novel</b></span></div>
+        <div class="slope" role="img" aria-label="Scores for six models. Claude Fable 5.2: 92.5 on textbook crystals, 52.2 on novel crystals. Claude Opus 5.6: 91.2 on textbook crystals, 48.1 on novel crystals. Gemini 4 Neon: 85.0 on textbook crystals, 43.1 on novel crystals. GPT-6.3 Astra: 81.2 on textbook crystals, 37.8 on novel crystals. Claude Opus 5.5: 78.8 on textbook crystals, 26.9 on novel crystals. Gemini Helium: 78.8 on textbook crystals, 24.4 on novel crystals."><svg class="slope-l" height="318" aria-hidden="true"><text x="20" y="25.9" text-anchor="end">93</text><text x="20" y="77.3" text-anchor="end">79</text></svg><svg class="slope-m" height="318" aria-hidden="true"><g class="ln"><line x1="0" y1="21.4" x2="100%" y2="172.5"/><line x1="0" y1="26.2" x2="100%" y2="187.9"/><line x1="0" y1="49.5" x2="100%" y2="206.6"/><line x1="0" y1="63.7" x2="100%" y2="226.5"/><line x1="0" y1="72.8" x2="100%" y2="267.4"/><line x1="0" y1="72.8" x2="100%" y2="276.8"/></g><g class="dt"><circle cx="0" cy="21.4" r="4"/><circle cx="100%" cy="172.5" r="4"/><circle cx="0" cy="26.2" r="4"/><circle cx="100%" cy="187.9" r="4"/><circle cx="0" cy="49.5" r="4"/><circle cx="100%" cy="206.6" r="4"/><circle cx="0" cy="63.7" r="4"/><circle cx="100%" cy="226.5" r="4"/><circle cx="0" cy="72.8" r="4"/><circle cx="100%" cy="267.4" r="4"/><circle cx="0" cy="72.8" r="4"/><circle cx="100%" cy="276.8" r="4"/></g></svg><svg class="slope-r" height="318" aria-hidden="true"><text x="14" y="177.0"><tspan class="v">52</tspan><tspan x="38">Claude Fable 5.2</tspan></text><text x="14" y="192.4"><tspan class="v">48</tspan><tspan x="38">Claude Opus 5.6</tspan></text><text x="14" y="211.1"><tspan class="v">43</tspan><tspan x="38">Gemini 4 Neon</tspan></text><text x="14" y="231.0"><tspan class="v">38</tspan><tspan x="38">GPT-6.3 Astra</tspan></text><text x="14" y="268.4"><tspan class="v">27</tspan><tspan x="38">Claude Opus 5.5</tspan></text><text x="14" y="284.8"><tspan class="v">24</tspan><tspan x="38">Gemini Helium</tspan></text></svg></div>
+        <figcaption class="cap">Crystal-Bench score (0 to 100). Higher is better.</figcaption>
+      </figure>
+    </article>
+
+    <div class="pair">
+      <article class="item">
+        <h3>Odra <span class="at">Quantum materials simulator (GPU and CPU)</span></h3>
+        <div class="body">
+          <p>A quantum materials (DFT) engine built from scratch for NVIDIA GPUs and multi-core CPUs. Drop-in compatible with Quantum ESPRESSO, matching reference energies, forces, stress, and output formats at a fraction of the runtime.</p>
+          <p>Runs as a standalone binary or an embeddable C/Fortran library (libodra), delivering an order-of-magnitude speedup on modern NVIDIA GPUs and multi-fold speedups on multi-core CPUs.</p>
+        </div>
+        <figure class="fig">
+          <div class="bars" role="img" aria-label="Runtime relative to tuned Quantum ESPRESSO 7.6. GPU benchmark on H200: 13.4 times faster. CPU benchmark on EPYC: 5.1 times faster.">
+            <span class="t">GPU benchmark (H200)</span>
+            <span>QE</span><svg aria-hidden="true"><rect class="q" width="100%" height="10" y="2"/></svg>
+            <span>Odra</span><svg aria-hidden="true"><rect class="o" width="7.46%" height="10" y="2"/><svg x="7.46%" overflow="visible"><text class="v" x="8" y="12">13.4× faster</text></svg></svg>
+            <span class="t">CPU benchmark (EPYC)</span>
+            <span>QE</span><svg aria-hidden="true"><rect class="q" width="100%" height="10" y="2"/></svg>
+            <span>Odra</span><svg aria-hidden="true"><rect class="o" width="19.61%" height="10" y="2"/><svg x="19.61%" overflow="visible"><text class="v" x="8" y="12">5.1× faster</text></svg></svg>
+          </div>
+          <figcaption class="cap">Runtime vs. tuned Quantum ESPRESSO 7.6. Shorter is faster.</figcaption>
+        </figure>
+        <p class="links">
+          <a href="https://mwajda.com/odra/">Demos &amp; capabilities</a>
+          <a href="https://github.com/Micik24/odra">Benchmarks &amp; docs</a>
+        </p>
+      </article>
+
+      <article class="item">
+        <h3>Fast optical simulations for materials <span class="at">TUM, Ortmann group</span></h3>
+        <div class="body">
+          <p>I overhauled the algorithms in the group’s optical-excitation simulation code and moved it to GPUs. On benchmarked workloads it runs about 1,000 times faster than on a 128-core CPU node.</p>
+          <p>I also extended its screening physics to match exact Bethe-Salpeter (BSE) reference spectra on crystalline solids.</p>
+        </div>
+        <figure class="fig dots">
+          <svg viewBox="0 0 50 20" role="img" aria-label="One thousand dots representing 128-core CPU runtime, with one blue dot at top left representing the new GPU runtime."><defs><pattern id="d" width="1" height="1" patternUnits="userSpaceOnUse"><circle cx=".5" cy=".5" r=".26" fill="#b4c3d0"/></pattern></defs><rect width="50" height="20" fill="url(#d)"/><circle cx=".5" cy=".5" r=".46" fill="#1f62a8"/></svg>
+          <figcaption class="cap">1,000 dots: 128-core CPU runtime. One blue dot: new GPU runtime.</figcaption>
+        </figure>
+        <p class="status">First-author manuscript in preparation.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec" id="notes">
+    <h2>Notes</h2>
+    <article class="note-row">
+      <div>
+        <h3>Testing world-model RL on DFT (ECHO-RL)</h3>
+        <p class="at">Research note, December 2026</p>
+      </div>
+      <div>
+        <p>Can training an RL agent to predict simulator outputs teach it materials physics? In a controlled experiment on <span class="nw">Qwen3-8B</span>, forward-prediction loss dropped cleanly on every unseen crystal, until a baseline check showed the model had only learned a crystal-blind prior over training digits.</p>
+        <p class="links">
+          <a href="notes/echo-dft-rl/">Read note</a>
+          <a href="https://github.com/Micik24/echo-dft-rl">Code &amp; logs</a>
+        </p>
+      </div>
+    </article>
+  </section>
+
+  <section class="sec" id="talks">
+    <h2>Talks and recognition</h2>
+    <ul class="log">
+      <li><span class="when">27 January 2027</span><div><i>GPU-Accelerated DFT for Materials Science on HPC: Faster Quantum ESPRESSO Workflows with Odra</i><span class="where">Invited webinar, ENCCS (EuroCC National Competence Centre Sweden)</span></div></li>
+      <li><span class="when">October 2026</span><div><i>Autonomous AI Agents in Computational Materials Research</i><span class="where">Group seminar, TUM (Ortmann group)</span></div></li>
+      <li><span class="when">Honors</span><div>Finalist, Polish Mathematical Olympiad<br>Finalist, hackaTUM 2025</div></li>
+    </ul>
+  </section>
+
+  <footer class="sec contact" id="contact">
+    <h2>Contact</h2>
+    <p>Always glad to hear from people working on AI for science, physical simulation, or materials discovery.</p>
+    <div class="links">
+      <a href="mailto:maciej@mwajda.com">maciej@mwajda.com</a>
+      <a href="https://github.com/Micik24">GitHub</a>
+      <a href="https://www.linkedin.com/in/maciej-marcin-wajda/">LinkedIn</a>
+      <a href="https://x.com/24Micik">X</a>
+    </div>
+    <div class="end"></div>
+  </footer>
+</main>
+</body>
+</html>
